@@ -1,0 +1,1 @@
+Drip leaves are the cousin to flow berries. appearing at the same time as glow berries.. it's a mystery in which role they play.
