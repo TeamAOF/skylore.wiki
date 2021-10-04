@@ -1,12 +1,9 @@
-Lux Hortus(light garden) - Jungle like biome with glowing properties
+white cherry oak meadow - Jungle like biome that at lower levels spawns clay
 
-Terra Somnia(land of dreams) -
+dry dunes - desert biome that has many mystery's and sand traps everywhere
 
-cerebri ignis(brain fire) -
+warped wallows - warped forest like biome. has chance at soul sand
 
-mors saltator(death of the dancer) - 
+decaying ruins - a decaying swamp world
 
-alta volare(fly high) - 
-
-caelum terras(heaven on earth) - 
 
